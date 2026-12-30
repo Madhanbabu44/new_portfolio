@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <meta name="description" content="Madhanbabu - Full-Stack & React Developer. Explore my portfolio, projects, skills, education, and experience.">
+   <meta name="keywords" content="Madhanbabu, React Developer, Full-Stack Developer, MERN Stack, Frontend Developer, Web Portfolio">
+   <meta name="author" content="Madhanbabu">
+
+   <!--=============== FAVICON ===============-->
+   <link rel="icon" type="image/svg+xml" href="assests/img/favicon.svg">
+   <link rel="alternate icon" href="assests/img/profile.png" type="image/png">
+
+   <!--=============== REMIXICONS ===============-->
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+
+   <!--=============== SWIPER CSS ===============-->
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+   <!--=============== MAIN CSS ===============-->
+   <link rel="stylesheet" href="assests/css/style.css">
+
+   <title>Madhanbabu | Full-Stack & React Developer</title>
+</head>
+<body>
+   <!-- CUSTOM CURSOR -->
+   <div class="cursor" id="cursor"></div>
+
+   <!--==================== HEADER & NAV ====================-->
+   <header class="header" id="header">
+      <nav class="nav container">
+         <a href="#home" class="nav__logo">
+            <span class="nav__logo-badge">M</span>
+            <span>Madhan</span>.dev
+         </a>
+
+         <div class="nav__menu" id="nav-menu">
+            <ul class="nav__list">
+               <li><a href="#home" class="nav__link active-link"><i class="ri-home-4-line"></i> Home</a></li>
+               <li><a href="#about" class="nav__link"><i class="ri-user-line"></i> About</a></li>
+               <li><a href="#work" class="nav__link"><i class="ri-briefcase-line"></i> Projects</a></li>
+               <li><a href="#education" class="nav__link"><i class="ri-graduation-cap-line"></i> Timeline</a></li>
+               <li><a href="#skills" class="nav__link"><i class="ri-code-s-slash-line"></i> Skills</a></li>
+               <li><a href="#contact" class="nav__link"><i class="ri-mail-send-line"></i> Contact</a></li>
+            </ul>
+
+            <a href="assests/Madhanbabu_Resume.pdf" download class="nav__contact-btn">
+               <i class="ri-file-download-line"></i> Resume
+            </a>
+
+            <!-- Close button for mobile -->
+            <button class="nav__close" id="nav-close" aria-label="Close menu">
+               <i class="ri-close-large-line"></i>
+            </button>
+         </div>
+
+         <!-- Toggle button for mobile -->
+         <button class="nav__toggle" id="nav-toggle" aria-label="Toggle menu">
+            <i class="ri-menu-line"></i>
+         </button>
+      </nav>
+   </header>
+
+   <!--==================== MAIN CONTENT ====================-->
+   <main class="main">
+      <!--==================== HOME / HERO ====================-->
+      <section class="home section" id="home">
+         <div class="blob-small" style="top: -2rem; left: -2rem;"></div>
+         <div class="blob-big" style="bottom: -5rem; right: -5rem;"></div>
+
+         <div class="home__container container grid">
+            <div class="home__data">
+               <h3 class="home__subtitle">Hi! I'm Madhanbabu 👋</h3>
+               <h1 class="home__title" aria-label="Creative Full-Stack Developer">
+                  Creative<br>
+                  <span class="home__title-highlight" id="home--typed" aria-hidden="true">Full-Stack Developer</span>
+               </h1>
+
+               <p class="home__description">
+                  Passionate MERN & React.js developer transforming creative designs into robust, responsive, and high-performance digital solutions.
+               </p>
+
+               <div class="home__buttons">
+                  <a href="#work" class="button">
+                     <span>View Projects</span>
+                     <i class="ri-arrow-right-line"></i>
+                  </a>
+                  <a href="assests/Madhanbabu_Resume.pdf" download class="button button--outline">
+                     <span>Download Resume</span>
+                     <i class="ri-download-2-line"></i>
+                  </a>
+               </div>
+
+               <!-- Quick Stats -->
+               <div class="home__stats">
+                  <div class="stat__item">
+                     <span class="stat__number">4<span>+</span></span>
+                     <span class="stat__label">Featured Projects</span>
+                  </div>
+                  <div class="stat__item">
+                     <span class="stat__number">2<span>+</span></span>
+                     <span class="stat__label">Internships</span>
+                  </div>
+                  <div class="stat__item">
+                     <span class="stat__number">M.Sc.<span>IT</span></span>
+                     <span class="stat__label">79% Post-Grad</span>
+                  </div>
+               </div>
+            </div>
+
+            <div class="home__images">
+               <div class="home__img-wrapper">
+                  <div class="home__box-1"></div>
+                  <div class="home__box-2"></div>
+                  <div class="home__box-3"></div>
+
+                  <img src="assests/img/profile.png" alt="Madhanbabu Portrait" class="home__img">
+
+                  <!-- Floating Tech Pills -->
+                  <div class="floating-tag floating-tag--1">
+                     <img src="assests/img/skills-frontend-4.svg" alt="React">
+                     <span>React.js</span>
+                  </div>
+                  <div class="floating-tag floating-tag--2">
+                     <img src="assests/img/skills-backend-5.svg" alt="Node.js">
+                     <span>Node.js</span>
+                  </div>
+                  <div class="floating-tag floating-tag--3">
+                     <img src="assests/img/mongodb.png" alt="MongoDB">
+                     <span>MongoDB</span>
+                  </div>
+
+                  <!-- Rotating Circular CTA -->
+                  <div class="home__circle">
+                     <span class="home__text" id="home-text">EXPLORE • MY • WORK • </span>
+                     <a href="#work" class="home__arrow" aria-label="Scroll to work">
+                        <i class="ri-arrow-down-line"></i>
+                     </a>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
+
+      <!--==================== ABOUT SECTION ====================-->
+      <section class="about section" id="about">
+         <div class="container">
+            <h2 class="section__title">About <span>Me</span></h2>
+            <p class="section__subtitle">Dedicated to crafting clean code, engaging user interfaces, and scalable full-stack web applications.</p>
+
+            <div class="about__headline-box">
+               <p class="about__title">
+                  A passionate <strong>Full-Stack & React Developer</strong> with a solid academic foundation in Information Technology. 
+                  Experienced in building modern responsive web apps with <span>MongoDB, Express, React, and Node.js</span>. 
+                  Committed to engineering excellence, seamless user experience, and continuous learning.
+               </p>
+
+               <div class="about__pillars">
+                  <div class="pillar__card">
+                     <div class="pillar__icon">
+                        <i class="ri-layout-masonry-line"></i>
+                     </div>
+                     <div class="pillar__content">
+                        <h3>Frontend Architecture</h3>
+                        <p>Specialized in modern React.js, reusable components, modular CSS, and responsive layouts.</p>
+                     </div>
+                  </div>
+
+                  <div class="pillar__card">
+                     <div class="pillar__icon">
+                        <i class="ri-server-line"></i>
+                     </div>
+                     <div class="pillar__content">
+                        <h3>Backend & REST APIs</h3>
+                        <p>Constructing scalable server endpoints with Node.js, Express, and database models in MongoDB.</p>
+                     </div>
+                  </div>
+
+                  <div class="pillar__card">
+                     <div class="pillar__icon">
+                        <i class="ri-paint-brush-line"></i>
+                     </div>
+                     <div class="pillar__content">
+                        <h3>UI/UX Implementation</h3>
+                        <p>Bridging Figma designs into pixel-perfect web interfaces with fluid animations and clean interactions.</p>
+                     </div>
+                  </div>
+               </div>
+
+               <div class="about__action">
+                  <a href="assests/Madhanbabu_Resume.pdf" download class="button">
+                     <span>View Full Resume</span>
+                     <i class="ri-arrow-right-line"></i>
+                  </a>
+               </div>
+            </div>
+         </div>
+      </section>
+
+      <!--==================== WORK / PROJECTS ====================-->
+      <section class="work section" id="work">
+         <div class="blob-big" style="top: 20%; left: -8rem;"></div>
+
+         <div class="container">
+            <h2 class="section__title">Featured <span>Projects</span></h2>
+            <p class="section__subtitle">A showcase of full-stack, frontend, and interactive web applications I've developed.</p>
+
+            <div class="work__swiper swiper">
+               <div class="swiper-wrapper">
+                  <!-- Project 1 -->
+                  <article class="work__card swiper-slide">
+                     <div class="work__img-box">
+                        <span class="work__number-badge">01 // FULL-STACK</span>
+                        <img src="assests/img/Project 4.png" alt="Job Portal Application" class="work__img">
+                     </div>
+                     <div class="work__data">
+                        <h3 class="work__name">Job Portal Platform</h3>
+                        <p class="work__description">A full-stack recruitment portal featuring applicant tracking, categorized job listings, employer dashboards, and secure authentication.</p>
+                        <div class="work__tags">
+                           <span class="work__tag">React.js</span>
+                           <span class="work__tag">Node.js</span>
+                           <span class="work__tag">Express</span>
+                           <span class="work__tag">MongoDB</span>
+                        </div>
+                        <div class="work__actions">
+                           <a href="https://github.com/Madhanbabu44/" target="_blank" class="work__btn work__btn--primary">
+                              <i class="ri-github-line"></i> Code
+                           </a>
+                           <a href="#contact" class="work__btn work__btn--secondary">
+                              <i class="ri-information-line"></i> Details
+                           </a>
+                        </div>
+                     </div>
+                  </article>
+
+                  <!-- Project 2 -->
+                  <article class="work__card swiper-slide">
+                     <div class="work__img-box">
+                        <span class="work__number-badge">02 // WEB APP</span>
+                        <img src="assests/img/Project 1.png" alt="Movies List Web App" class="work__img">
+                     </div>
+                     <div class="work__data">
+                        <h3 class="work__name">Movies Discovery Hub</h3>
+                        <p class="work__description">Dynamic entertainment discovery web application with live API integration, genre filtering, search, and responsive media cards.</p>
+                        <div class="work__tags">
+                           <span class="work__tag">React.js</span>
+                           <span class="work__tag">TMDB API</span>
+                           <span class="work__tag">CSS3</span>
+                           <span class="work__tag">Responsive</span>
+                        </div>
+                        <div class="work__actions">
+                           <a href="https://github.com/Madhanbabu44/" target="_blank" class="work__btn work__btn--primary">
+                              <i class="ri-github-line"></i> Code
+                           </a>
+                           <a href="#contact" class="work__btn work__btn--secondary">
+                              <i class="ri-information-line"></i> Details
+                           </a>
+                        </div>
+                     </div>
+                  </article>
+
+                  <!-- Project 3 -->
+                  <article class="work__card swiper-slide">
+                     <div class="work__img-box">
+                        <span class="work__number-badge">03 // TRAVEL UI</span>
+                        <img src="assests/img/Project 2.png" alt="Holiday Trip Planner" class="work__img">
+                     </div>
+                     <div class="work__data">
+                        <h3 class="work__name">Holiday Trip Planner</h3>
+                        <p class="work__description">Modern vacation and itinerary planning platform designed to simplify holiday exploration with interactive destinations and clean UI.</p>
+                        <div class="work__tags">
+                           <span class="work__tag">JavaScript</span>
+                           <span class="work__tag">HTML5</span>
+                           <span class="work__tag">CSS Grid</span>
+                           <span class="work__tag">UI/UX</span>
+                        </div>
+                        <div class="work__actions">
+                           <a href="https://github.com/Madhanbabu44/" target="_blank" class="work__btn work__btn--primary">
+                              <i class="ri-github-line"></i> Code
+                           </a>
+                           <a href="#contact" class="work__btn work__btn--secondary">
+                              <i class="ri-information-line"></i> Details
+                           </a>
+                        </div>
+                     </div>
+                  </article>
+
+                  <!-- Project 4 -->
+                  <article class="work__card swiper-slide">
+                     <div class="work__img-box">
+                        <span class="work__number-badge">04 // FINANCE APP</span>
+                        <img src="assests/img/project 3.png" alt="Smart Expense Tracker" class="work__img">
+                     </div>
+                     <div class="work__data">
+                        <h3 class="work__name">Smart Expense Tracker</h3>
+                        <p class="work__description">Personal finance web app to monitor daily budgets, categorize income and expenses, and compute real-time cash flow summaries.</p>
+                        <div class="work__tags">
+                           <span class="work__tag">React.js</span>
+                           <span class="work__tag">Local Storage</span>
+                           <span class="work__tag">CSS3</span>
+                           <span class="work__tag">State Mgmt</span>
+                        </div>
+                        <div class="work__actions">
+                           <a href="https://github.com/Madhanbabu44/" target="_blank" class="work__btn work__btn--primary">
+                              <i class="ri-github-line"></i> Code
+                           </a>
+                           <a href="#contact" class="work__btn work__btn--secondary">
+                              <i class="ri-information-line"></i> Details
+                           </a>
+                        </div>
+                     </div>
+                  </article>
+               </div>
+               <div class="swiper-pagination"></div>
+            </div>
+         </div>
+      </section>
+
+      <!--==================== TIMELINE (EDUCATION & EXPERIENCE) ====================-->
+      <section class="timeline section" id="education">
+         <div class="container">
+            <h2 class="section__title">Education & <span>Experience</span></h2>
+            <p class="section__subtitle">My academic qualifications and professional hands-on internships.</p>
+
+            <div class="timeline__container">
+               <!-- Education Column -->
+               <div class="timeline__column">
+                  <div class="timeline__column-header">
+                     <div class="timeline__header-icon">
+                        <i class="ri-graduation-cap-line"></i>
+                     </div>
+                     <h3>Education</h3>
+                  </div>
+
+                  <div class="timeline__track">
+                     <!-- Degree 1 -->
+                     <article class="timeline__card">
+                        <div class="timeline__meta">
+                           <span class="timeline__date">2022 — 2024</span>
+                           <span class="timeline__score">79% (First Class)</span>
+                        </div>
+                        <h4 class="timeline__title">M.Sc. Information Technology</h4>
+                        <div class="timeline__subtitle">
+                           <i class="ri-map-pin-line"></i>
+                           <span>Alagappa University, Science Campus, Karaikudi</span>
+                        </div>
+                        <p class="timeline__desc">
+                           Completed advanced studies in full-stack web architectures, database design, cloud platforms, and modern software development practices.
+                        </p>
+                     </article>
+
+                     <!-- Degree 2 -->
+                     <article class="timeline__card">
+                        <div class="timeline__meta">
+                           <span class="timeline__date">2019 — 2022</span>
+                           <span class="timeline__score">90.56% (Distinction)</span>
+                        </div>
+                        <h4 class="timeline__title">B.Voc. Software Development</h4>
+                        <div class="timeline__subtitle">
+                           <i class="ri-map-pin-line"></i>
+                           <span>Arumugam Pillai Seethai Ammal College, Thirupathur</span>
+                        </div>
+                        <p class="timeline__desc">
+                           Graduated with distinction with in-depth training in programming languages, web engineering, system analysis, and responsive user interfaces.
+                        </p>
+                     </article>
+
+                     <!-- Degree 3 -->
+                     <article class="timeline__card">
+                        <div class="timeline__meta">
+                           <span class="timeline__date">2018 — 2019</span>
+                           <span class="timeline__score">67%</span>
+                        </div>
+                        <h4 class="timeline__title">Higher Secondary School (+2)</h4>
+                        <div class="timeline__subtitle">
+                           <i class="ri-map-pin-line"></i>
+                           <span>Sri Meenachi Surendharesvarer HSS, Karaikudi</span>
+                        </div>
+                        <p class="timeline__desc">
+                           Completed higher secondary education with focus on science and computer foundations.
+                        </p>
+                     </article>
+                  </div>
+               </div>
+
+               <!-- Experience Column -->
+               <div class="timeline__column">
+                  <div class="timeline__column-header">
+                     <div class="timeline__header-icon">
+                        <i class="ri-briefcase-4-line"></i>
+                     </div>
+                     <h3>Internships</h3>
+                  </div>
+
+                  <div class="timeline__track">
+                     <!-- Internship 1 -->
+                     <article class="timeline__card">
+                        <div class="timeline__meta">
+                           <span class="timeline__date">Sep 2026 — Dec 2026</span>
+                           <span class="timeline__score">Completed</span>
+                        </div>
+                        <h4 class="timeline__title">Software Developer Intern</h4>
+                        <div class="timeline__subtitle">
+                           <i class="ri-building-line"></i>
+                           <span>Techiedoods Solutions Pvt. Ltd.</span>
+                        </div>
+                        <p class="timeline__desc">
+                           Collaborated with developers and interns to build software applications from scratch, led frontend development and UI implementation, identified bugs, and contributed to the company's official website.
+                        </p>
+                     </article>
+
+                     <!-- Internship 2 -->
+                     <article class="timeline__card">
+                        <div class="timeline__meta">
+                           <span class="timeline__date">Jan 2024 — Apr 2024</span>
+                           <span class="timeline__score">Completed</span>
+                        </div>
+                        <h4 class="timeline__title">Web Development Intern</h4>
+                        <div class="timeline__subtitle">
+                           <i class="ri-building-line"></i>
+                           <span>Code Bind Technologies</span>
+                        </div>
+                        <p class="timeline__desc">
+                           Implemented responsive user interfaces across devices, improved layouts and usability, and gained practical experience in debugging and web development workflows.
+                        </p>
+                     </article>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
+
+      <!--==================== SKILLS SECTION ====================-->
+      <section class="skills section" id="skills">
+         <div class="blob-small" style="top: 30%; right: -3rem;"></div>
+
+         <div class="container">
+            <h2 class="section__title">Technical <span>Skills</span></h2>
+            <p class="section__subtitle">Technologies, frameworks, and developer tools I leverage to build digital products.</p>
+
+            <div class="skills__container">
+               <!-- Frontend Card -->
+               <div class="skills__card">
+                  <div class="skills__card-header">
+                     <div class="skills__icon-badge">
+                        <i class="ri-layout-3-line"></i>
+                     </div>
+                     <h3 class="skills__card-title">Frontend</h3>
+                  </div>
+
+                  <div class="skills__grid">
+                     <div class="skill__item">
+                        <i class="devicon-html5-plain skill__icon" aria-hidden="true"></i>
+                        <span class="skill__name">HTML5</span>
+                     </div>
+                     <div class="skill__item">
+                        <i class="devicon-css3-plain skill__icon" aria-hidden="true"></i>
+                        <span class="skill__name">CSS3</span>
+                     </div>
+                     <div class="skill__item">
+                        <i class="devicon-javascript-plain skill__icon" aria-hidden="true"></i>
+                        <span class="skill__name">JavaScript</span>
+                     </div>
+                     <div class="skill__item">
+                        <i class="devicon-react-original skill__icon" aria-hidden="true"></i>
+                        <span class="skill__name">React.js</span>
+                     </div>
+                     <div class="skill__item">
+                        <i class="devicon-typescript-plain skill__icon" aria-hidden="true"></i>
+                        <span class="skill__name">TypeScript</span>
+                     </div>
+                     <div class="skill__item">
+                        <i class="devicon-nextjs-original skill__icon" aria-hidden="true"></i>
+                        <span class="skill__name">Next.js</span>
+                     </div>
+                     <div class="skill__item">
+                        <i class="ri-layout-grid-line skill__icon skill__icon--remix" aria-hidden="true"></i>
+                        <span class="skill__name">Material UI</span>
+                     </div>
+                     <div class="skill__item">
+                        <i class="ri-shield-check-line skill__icon skill__icon--remix" aria-hidden="true"></i>
+                        <span class="skill__name">Zod</span>
+                     </div>
+                     <div class="skill__item">
+                        <i class="ri-exchange-line skill__icon skill__icon--remix" aria-hidden="true"></i>
+                        <span class="skill__name">Axios</span>
+                     </div>
+                  </div>
+               </div>
+
+               <!-- MERN Backend Card -->
+               <div class="skills__card">
+                  <div class="skills__card-header">
+                     <div class="skills__icon-badge">
+                        <i class="ri-database-2-line"></i>
+                     </div>
+                     <h3 class="skills__card-title">Backend & Database</h3>
+                  </div>
+
+                  <div class="skills__grid">
+                     <div class="skill__item">
+                        <i class="devicon-nodejs-plain skill__icon" aria-hidden="true"></i>
+                        <span class="skill__name">Node.js</span>
+                     </div>
+                     <div class="skill__item">
+                        <i class="devicon-express-original skill__icon" aria-hidden="true"></i>
+                        <span class="skill__name">Express.js</span>
+                     </div>
+                     <div class="skill__item">
+                        <i class="devicon-mongodb-plain skill__icon" aria-hidden="true"></i>
+                        <span class="skill__name">MongoDB</span>
+                     </div>
+                     <div class="skill__item">
+                        <i class="devicon-postgresql-plain skill__icon" aria-hidden="true"></i>
+                        <span class="skill__name">PostgreSQL</span>
+                     </div>
+                     <div class="skill__item">
+                        <i class="ri-api-line skill__icon skill__icon--remix" aria-hidden="true"></i>
+                        <span class="skill__name">REST API</span>
+                     </div>
+                     <div class="skill__item">
+                        <i class="ri-shield-keyhole-line skill__icon skill__icon--remix" aria-hidden="true"></i>
+                        <span class="skill__name">JWT / Auth</span>
+                     </div>
+                     <div class="skill__item">
+                        <i class="ri-user-settings-line skill__icon skill__icon--remix" aria-hidden="true"></i>
+                        <span class="skill__name">RBAC</span>
+                     </div>
+                  </div>
+               </div>
+
+               <!-- Tools Card -->
+               <div class="skills__card">
+                  <div class="skills__card-header">
+                     <div class="skills__icon-badge">
+                        <i class="ri-tools-line"></i>
+                     </div>
+                     <h3 class="skills__card-title">Tools & Workflow</h3>
+                  </div>
+
+                  <div class="skills__grid">
+                     <div class="skill__item">
+                        <i class="devicon-git-plain skill__icon" aria-hidden="true"></i>
+                        <span class="skill__name">Git</span>
+                     </div>
+                     <div class="skill__item">
+                        <i class="devicon-github-original skill__icon" aria-hidden="true"></i>
+                        <span class="skill__name">GitHub</span>
+                     </div>
+                     <div class="skill__item">
+                        <i class="devicon-vscode-plain skill__icon" aria-hidden="true"></i>
+                        <span class="skill__name">VS Code</span>
+                     </div>
+                     <div class="skill__item">
+                        <i class="devicon-figma-plain skill__icon" aria-hidden="true"></i>
+                        <span class="skill__name">Figma</span>
+                     </div>
+                     <div class="skill__item">
+                        <i class="devicon-postman-plain skill__icon" aria-hidden="true"></i>
+                        <span class="skill__name">Postman</span>
+                     </div>
+                     <div class="skill__item">
+                        <i class="devicon-npm-original-wordmark skill__icon" aria-hidden="true"></i>
+                        <span class="skill__name">npm</span>
+                     </div>
+                     <div class="skill__item">
+                        <i class="devicon-amazonwebservices-plain-wordmark skill__icon" aria-hidden="true"></i>
+                        <span class="skill__name">AWS</span>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
+
+      <!--==================== CONTACT SECTION ====================-->
+      <section class="contact section" id="contact">
+         <div class="container">
+            <h2 class="section__title">Get In <span>Touch</span></h2>
+            <p class="section__subtitle">Have a project in mind or an exciting job opportunity? Let's connect!</p>
+
+            <div class="contact__container">
+               <div class="contact__content">
+                  <div class="contact__intro">
+                     <h3>Let's talk about everything!</h3>
+                     <p>Feel free to reach out directly via email, phone, or connect with me across social platforms.</p>
+                  </div>
+
+                  <a href="mailto:madhanbabu482@gmail.com" class="contact__card">
+                     <div class="contact__card-info">
+                        <div class="contact__card-icon">
+                           <i class="ri-mail-line"></i>
+                        </div>
+                        <div>
+                           <span class="contact__card-type">Email</span>
+                           <address class="contact__card-value">madhanbabu482@gmail.com</address>
+                        </div>
+                     </div>
+                     <span class="contact__arrow-btn"><i class="ri-arrow-right-line"></i></span>
+                  </a>
+
+                  <a href="tel:+919514536162" class="contact__card">
+                     <div class="contact__card-info">
+                        <div class="contact__card-icon">
+                           <i class="ri-phone-line"></i>
+                        </div>
+                        <div>
+                           <span class="contact__card-type">Phone</span>
+                           <span class="contact__card-value">+91 9514536162</span>
+                        </div>
+                     </div>
+                     <span class="contact__arrow-btn"><i class="ri-arrow-right-line"></i></span>
+                  </a>
+
+                  <a href="https://www.linkedin.com/in/madhan482/" target="_blank" class="contact__card">
+                     <div class="contact__card-info">
+                        <div class="contact__card-icon">
+                           <i class="ri-linkedin-box-line"></i>
+                        </div>
+                        <div>
+                           <span class="contact__card-type">LinkedIn</span>
+                           <span class="contact__card-value">linkedin.com/in/madhan482</span>
+                        </div>
+                     </div>
+                     <span class="contact__arrow-btn"><i class="ri-arrow-right-line"></i></span>
+                  </a>
+
+                  <a href="https://github.com/Madhanbabu44/" target="_blank" class="contact__card">
+                     <div class="contact__card-info">
+                        <div class="contact__card-icon">
+                           <i class="ri-github-line"></i>
+                        </div>
+                        <div>
+                           <span class="contact__card-type">GitHub</span>
+                           <span class="contact__card-value">github.com/Madhanbabu44</span>
+                        </div>
+                     </div>
+                     <span class="contact__arrow-btn"><i class="ri-arrow-right-line"></i></span>
+                  </a>
+               </div>
+
+               <!-- Form Box -->
+               <div class="contact__form-box">
+                  <form action="#" class="contact__form" id="contact-form">
+                     <div class="form__group">
+                        <input type="text" class="form__input" placeholder=" " id="user_name" name="user_name" required autocomplete="name">
+                        <label for="user_name" class="form__label">Your Full Name</label>
+                     </div>
+
+                     <div class="form__group">
+                        <input type="email" class="form__input" placeholder=" " id="user_email" name="user_email" required autocomplete="email">
+                        <label for="user_email" class="form__label">Your Email Address</label>
+                     </div>
+
+                     <div class="form__group">
+                        <textarea class="form__input form__textarea" placeholder=" " id="user_message" name="user_message" required></textarea>
+                        <label for="user_message" class="form__label">Your Message</label>
+                     </div>
+
+                     <button type="submit" class="button" id="contact-button">
+                        <span>Send Message</span>
+                        <i class="ri-send-plane-fill"></i>
+                     </button>
+
+                     <p class="contact__status-msg" id="contact-message"></p>
+                  </form>
+               </div>
+            </div>
+         </div>
+      </section>
+   </main>
+
+   <!--==================== FOOTER ====================-->
+   <footer class="footer">
+      <div class="footer__container container">
+         <div class="footer__brand">
+            <h2 class="footer__title">Madhanbabu</h2>
+            <p class="footer__subtitle">Crafting modern, accessible, and high-performance digital experiences.</p>
+         </div>
+
+         <ul class="footer__links">
+            <li><a href="#home" class="footer__link">Home</a></li>
+            <li><a href="#about" class="footer__link">About</a></li>
+            <li><a href="#work" class="footer__link">Projects</a></li>
+            <li><a href="#education" class="footer__link">Timeline</a></li>
+            <li><a href="#contact" class="footer__link">Contact</a></li>
+         </ul>
+
+         <ul class="footer__social">
+            <li>
+               <a href="https://www.linkedin.com/in/madhan482/" target="_blank" class="footer__social-btn" aria-label="LinkedIn">
+                  <i class="ri-linkedin-box-line"></i>
+               </a>
+            </li>
+            <li>
+               <a href="https://github.com/Madhanbabu44/" target="_blank" class="footer__social-btn" aria-label="GitHub">
+                  <i class="ri-github-line"></i>
+               </a>
+            </li>
+            <li>
+               <a href="mailto:madhanbabu482@gmail.com" class="footer__social-btn" aria-label="Email">
+                  <i class="ri-mail-line"></i>
+               </a>
+            </li>
+         </ul>
+
+         <small class="footer__copy">&copy; 2026 Madhanbabu. All Rights Reserved.</small>
+      </div>
+   </footer>
+
+   <!--========== SCROLL UP BUTTON ==========-->
+   <a href="#home" class="scrollup" id="scroll-up" aria-label="Scroll to top">
+      <i class="ri-arrow-up-line"></i>
+   </a>
+
+   <!--=============== VENDOR SCRIPTS ===============-->
+   <script src="https://cdnjs.cloudflare.com/ajax/libs/scrollReveal.js/4.0.9/scrollreveal.min.js"></script>
+   <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.1.0/typed.umd.min.js"></script>
+   <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+   <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+   <!--=============== MAIN JS ===============-->
+   <script src="assests/js/main.js"></script>
+</body>
+</html>
